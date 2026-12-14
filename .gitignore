@@ -1,0 +1,25 @@
+# Official Wazuh source repository
+/wazuh-docker/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Certificates and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs and backups
+*.log
+*.backup
+*.bak
+
+# Windows metadata
+*:Zone.Identifier
+
+# Generated data
+data/
+volumes/
