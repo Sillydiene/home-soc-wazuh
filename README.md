@@ -99,3 +99,9 @@ Private keys, certificates, passwords, and sensitive configuration files are exc
 
 Ongoing project 
 
+
+## Documentation
+
+- [Wazuh Installation Guide](documentation/01-wazuh-installation.md)
+- [Technical Challenges and Solutions](documentation/02-technical-challenges.md)
+
